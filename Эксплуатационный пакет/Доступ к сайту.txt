@@ -1,0 +1,19 @@
+Сайт «The мясо» (локальный запуск)
+http://localhost:5173/
+
+Запуск из папки web:
+  npm install
+  npm run dev
+
+Пароль всех демо-учёток: Horn123!
+
+Клиент: client / ivan
+Администратор БД: dba
+Управляющий: manager
+Официант: waiter
+Повар: cook
+Кладовщик: storeman
+Бухгалтер: accountant
+
+Репозиторий:
+https://github.com/desnaebuchayahhh/cursovoy

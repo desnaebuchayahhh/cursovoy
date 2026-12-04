@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.sqlite
+*.sqlite-journal
+__pycache__/
+*.tmpzip
+~$*
+_ref_extract/
+_docs_build/_example_shots/
+_docs_build/_example_note/
+_docs_build/_check/
+_tz_extract.txt

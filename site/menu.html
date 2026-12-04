@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меню — The мясо</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div data-header></div>
+
+  <div class="page-head">
+    <p class="kicker">The мясо</p>
+    <h1>Меню</h1>
+  </div>
+
+  <section class="section" style="padding-top: 12px">
+    <div class="chips" data-chips>
+      <button class="chip is-active" data-cat="все">Все</button>
+      <button class="chip" data-cat="стейки">Стейки</button>
+      <button class="chip" data-cat="гриль">Гриль</button>
+      <button class="chip" data-cat="закуски">Закуски</button>
+      <button class="chip" data-cat="салаты">Салаты</button>
+      <button class="chip" data-cat="гарниры">Гарниры</button>
+    </div>
+    <div class="dish-grid" data-dishes data-allow-hall="true"></div>
+  </section>
+
+  <div data-footer></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

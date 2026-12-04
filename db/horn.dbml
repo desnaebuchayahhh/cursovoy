@@ -1,0 +1,119 @@
+// The мясо — простая модель. Вставить на https://dbdiagram.io/d
+
+Table roles {
+  id smallint [pk]
+  code text [unique, not null]
+  name text [not null]
+}
+
+Table users {
+  id bigint [pk]
+  role_id smallint [not null, ref: > roles.id]
+  login text [unique, not null]
+  full_name text [not null]
+  is_active boolean [not null]
+}
+
+Table employees {
+  id bigint [pk]
+  user_id bigint [unique, not null, ref: - users.id]
+}
+
+Table clients {
+  id bigint [pk]
+  user_id bigint [unique, not null, ref: - users.id]
+  full_name text [not null]
+  phone text [unique, not null]
+}
+
+Table dining_tables {
+  id smallint [pk]
+  number text [unique, not null]
+  seats smallint [not null]
+}
+
+Table reservations {
+  id bigint [pk]
+  client_id bigint [not null, ref: > clients.id]
+  table_id smallint [not null, ref: > dining_tables.id]
+  starts_at timestamptz [not null]
+  status text [not null]
+}
+
+Table dishes {
+  id bigint [pk]
+  name text [not null]
+  category text [not null]
+  price numeric [not null]
+  cook_minutes smallint [not null]
+}
+
+Table ingredients {
+  id bigint [pk]
+  name text [unique, not null]
+  qty numeric [not null]
+}
+
+Table recipe_items {
+  dish_id bigint [not null, ref: > dishes.id]
+  ingredient_id bigint [not null, ref: > ingredients.id]
+  qty numeric [not null]
+
+  indexes { (dish_id, ingredient_id) [pk] }
+}
+
+Table orders {
+  id bigint [pk]
+  channel text [not null]
+  table_id smallint [ref: > dining_tables.id]
+  waiter_id bigint [ref: > employees.id]
+  client_id bigint [ref: > clients.id]
+  total numeric [not null]
+  status text [not null]
+}
+
+Table order_items {
+  id bigint [pk]
+  order_id bigint [not null, ref: > orders.id]
+  dish_id bigint [not null, ref: > dishes.id]
+  qty smallint [not null]
+}
+
+Table payments {
+  id bigint [pk]
+  order_id bigint [not null, ref: > orders.id]
+  method text [not null]
+  amount numeric [not null]
+}
+
+Table suppliers {
+  id bigint [pk]
+  name text [not null]
+}
+
+Table supplies {
+  id bigint [pk]
+  supplier_id bigint [not null, ref: > suppliers.id]
+  ingredient_id bigint [not null, ref: > ingredients.id]
+  qty numeric [not null]
+}
+
+Table supply_requests {
+  id bigint [pk]
+  status text [not null]
+}
+
+Table supply_request_items {
+  request_id bigint [not null, ref: > supply_requests.id]
+  ingredient_id bigint [not null, ref: > ingredients.id]
+  qty numeric [not null]
+
+  indexes { (request_id, ingredient_id) [pk] }
+}
+
+Table audit_log {
+  id bigint [pk]
+  user_id bigint [ref: > users.id]
+  action text [not null]
+  entity text [not null]
+}

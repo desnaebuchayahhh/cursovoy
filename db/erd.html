@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>The мясо — ERD</title>
+  <style>
+    body { margin: 24px; font: 13px/1.4 "Segoe UI", Arial, sans-serif; color: #111; }
+    h1 { font-size: 20px; margin: 0 0 6px; }
+    .lead { color: #444; margin: 0 0 18px; max-width: 920px; }
+    .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 36px 28px; max-width: 1180px; }
+    .ent { border: 1.5px solid #111; background: #fff; }
+    .ent b { display: block; text-align: center; padding: 6px; border-bottom: 1.5px solid #111; background: #f3f3f3; }
+    .ent ul { margin: 0; padding: 6px 10px; list-style: none; }
+    .ent li { font-size: 12px; }
+    .pk { text-decoration: underline; }
+    .fk { font-style: italic; }
+    .empty { visibility: hidden; }
+    .note { margin-top: 22px; color: #333; max-width: 920px; }
+  </style>
+</head>
+<body>
+  <h1>The мясо — логическая модель</h1>
+  <p class="lead">Crow’s Foot. Связи идут по сетке: соседние сущности соединены горизонтально или вертикально. 1:1 — пользователь↔сотрудник и пользователь↔клиент.</p>
+  <div class="grid">
+    <article class="ent"><b>Роли</b><ul><li class="pk">код</li><li>наименование</li></ul></article>
+    <article class="ent"><b>Пользователи</b><ul><li class="pk">код</li><li class="fk">роль</li><li>логин</li></ul></article>
+    <article class="ent"><b>Сотрудники</b><ul><li class="pk">код</li><li class="fk">пользователь (уник.)</li></ul></article>
+    <div class="empty"></div>
+    <article class="ent"><b>Ингредиенты</b><ul><li class="pk">код</li><li>название</li><li>остаток</li></ul></article>
+    <article class="ent"><b>Поставки</b><ul><li class="pk">код</li><li class="fk">поставщик</li><li class="fk">ингредиент</li></ul></article>
+
+    <article class="ent"><b>Журнал аудита</b><ul><li class="pk">код</li><li class="fk">пользователь</li><li>операция</li></ul></article>
+    <article class="ent"><b>Клиенты</b><ul><li class="pk">код</li><li class="fk">пользователь (уник.)</li><li>телефон</li></ul></article>
+    <article class="ent"><b>Заказы</b><ul><li class="pk">код</li><li>канал</li><li class="fk">клиент</li></ul></article>
+    <article class="ent"><b>Позиции заказа</b><ul><li class="pk">код</li><li class="fk">заказ</li><li class="fk">блюдо</li></ul></article>
+    <article class="ent"><b>Состав блюда</b><ul><li class="pk">блюдо + ингредиент</li><li>количество</li></ul></article>
+    <article class="ent"><b>Поставщики</b><ul><li class="pk">код</li><li>название</li></ul></article>
+
+    <article class="ent"><b>Столы</b><ul><li class="pk">код</li><li>номер</li><li>места</li></ul></article>
+    <article class="ent"><b>Бронирования</b><ul><li class="pk">код</li><li class="fk">клиент</li><li class="fk">стол</li></ul></article>
+    <article class="ent"><b>Оплаты</b><ul><li class="pk">код</li><li class="fk">заказ</li><li>сумма</li></ul></article>
+    <div class="empty"></div>
+    <article class="ent"><b>Блюда</b><ul><li class="pk">код</li><li>название</li><li>цена</li></ul></article>
+  </div>
+  <p class="note">
+    Рабочий файл: <code>db/horn.drawio</code> — лист «Логическая» и лист «Физическая».
+  </p>
+</body>
+</html>

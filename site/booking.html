@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бронирование — The мясо</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div data-header></div>
+
+  <div class="page-head">
+    <p class="kicker">Стол без ожидания</p>
+    <h1>Бронирование</h1>
+  </div>
+
+  <section class="section" style="padding-top: 12px">
+    <p class="section-lead">Система не даст пересечь две активные брони на один столик. Предзаказ — не позднее чем за 3 часа до визита.</p>
+    <form class="form-card" data-booking>
+      <div class="form-grid two">
+        <label class="field"><span>Дата</span><input type="date" name="date" required></label>
+        <label class="field"><span>Время</span><input type="time" name="time" min="12:00" max="22:00" required></label>
+        <label class="field"><span>Гостей</span><input type="number" name="guests" min="1" max="12" value="2" required></label>
+        <label class="field"><span>Телефон</span><input type="tel" name="phone" placeholder="+7" required></label>
+      </div>
+      <div class="form-grid" style="margin-top:14px">
+        <label class="field"><span>Имя</span><input type="text" name="name" required></label>
+        <label class="field"><span>Комментарий</span><textarea name="comment" rows="3" placeholder="Аллергия, детский стул, у окна"></textarea></label>
+        <label class="check">
+          <input type="checkbox" name="preorder">
+          <span>Предзаказ блюд к брони — кухня приготовит к вашему времени</span>
+        </label>
+        <button class="btn-pill is-solid" type="submit">Забронировать</button>
+      </div>
+      <p class="form-note">После подтверждения официант встретит вас в зале. Оплата — у бухгалтера.</p>
+    </form>
+  </section>
+
+  <div data-footer></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

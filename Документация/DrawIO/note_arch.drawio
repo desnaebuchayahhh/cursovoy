@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="6d38026c" name="Архитектура">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" page="1" pageScale="1" pageWidth="1030" pageHeight="210" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+<mxCell id="2" value="Браузер" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="40" y="70" width="130" height="54" as="geometry"/></mxCell>
+<mxCell id="3" value="React" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="230" y="70" width="130" height="54" as="geometry"/></mxCell>
+<mxCell id="4" value="REST API" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="420" y="70" width="140" height="54" as="geometry"/></mxCell>
+<mxCell id="5" value="Node.js" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="620" y="70" width="140" height="54" as="geometry"/></mxCell>
+<mxCell id="6" value="SQLite" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="830" y="40" width="160" height="50" as="geometry"/></mxCell>
+<mxCell id="7" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Arial;fontSize=12;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="8" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Arial;fontSize=12;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="9" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Arial;fontSize=12;" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="10" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Arial;fontSize=12;" edge="1" parent="1" source="5" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="11" value="Файлы копий" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="830" y="120" width="160" height="50" as="geometry"/></mxCell>
+<mxCell id="12" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Arial;fontSize=12;" edge="1" parent="1" source="5" target="11"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
